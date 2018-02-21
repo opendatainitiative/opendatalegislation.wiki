@@ -1,8 +1,6 @@
 # Abstract
 Many open data implementations are the result of good management and their policies. But any good policy can be modified by a change in management. To make good policy permanent, the policy must be made into a law. The law must cover just enough detail to establish a framework that the open data implementation can be built upon.
 
-# Project Repository https://github.com/opendatainitiative/opendatalegislation
-
 # Objectives broken down into two parts:
 * Existing Open Data Legislation with analysis (index)
 * Model Open Data Legislation (how-to, implementation)
