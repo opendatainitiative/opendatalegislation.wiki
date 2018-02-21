@@ -31,23 +31,28 @@ Many open data implementations are the result of good management and their polic
   * Summary
   * Bill Text
 
+# Model Open Data Legislation 
+* 1H 2018 Project Objectives (proposed)
+  * Open Data Legislation Guiding Principals (reasons)
+  * Open Data Legislation Framework (key components)
+  * Technical Implementation Specifications / Outline (e.g. dataohio board)
+  * Implementation Budgeting Guidelines (e.g. competitive bidding driving standardization, reducing costs through automation [yearly audits, FOIA requests], driving down the cost of local governments)
+  * Review and contrast published State Open Data Legislation
+  * Publish ODI States and Municipal open data legislation with updated revisions at least twice annually
+  * Collaborate with Government and Policy organizations
+* We collaborate in the open using this wiki, github repository, mailing list discussions, and public meetings. We find experienced people like Duffey and Robb that have been working on the problem of turning good policy into good law. We publish results of our work at least once every six months for public review.
 
-## Ohio 
-* Go to Ohio Treasury office to hold webinar discussion with Buckeye Institute on financial transparency legislation. Scheduled for 29 Jan 2018. Review here https://opendatainitiative.github.io/events/2018-01-29-ohio-townhall/
-* Hold ohio legislation and open data legislation project discussion right after Ohio webinar on open source collaboration on financial transparency legislation. How to get through legislature, how to write, how testify, experiences documented as reference. Find agenda here https://docs.google.com/document/d/1bvIlctsYC6KpTrsRikQlwRO_0UT67TH8j5QrBHD5OkQ/edit?usp=sharing
-* We can use DataOhio as a starting point for development
-* 2013 introduced http://www.ohiohouse.gov/republicans/press/reps-duffey-hagan-discuss-dataohio-initiative-to-increase-transparency-modernize-government
-* [https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-3 Ohio GA132 House Bill 3]
-* [http://www.ohiohouse.gov/mike-duffey/press/dataohio-reintroduced-to-encourage-public-record-data-online DataOhio re-introduced, transparency legislation that twice passed the Ohio House and which seems to have inspired Governor Kasich to follow suit with government data initiatives in his proposed budget]
-  * DataOhio legislation has past house twice, failed in senate
-  * The house finance committee has it right now  and it has been mired on the policy and limited budget $300K available
-  * Now that the state budget process has been completed, DataOhio is a top ten bill
-  * The bill sets up the board, office, and grant program. Likely with private partners.
-  * 13 dec 2017 out of finance committee and passed house https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-3
-  * Legislation text http://search-prod.lis.state.oh.us/solarapi/v1/general_assembly_132/bills/hb3/RH/01?format=pdf
-  * Next step for GA132 HB-3 is to be taken up by the Ohio Senate
+# Meetings
+* We have not started publicly meeting yet. Email the mailing list below your interest and we can schedule a regular time to start meeting. 
+* We will always publicly post the meeting agenda and details here.
 
-## California
+# Discuss Tools on the Mailing List
+* Email Address: [mailto:opendatainitiative@lists.opendatainitiative.io opendatainitiative@lists.opendatainitiative.io]
+* Subject: [open data legislation] setting a meeting time
+* Message: Let’s start meeting to discuss the project. How about a hangout next Monday at 11am?
+* Review the [[MailingListEtiquette]] for more details on using the mailing lists
+
+## Notes on California
 * Find here a collection of references for right now. As we get organized, this page will reflect that.
 * Cal Policy Center Transparency post from 2017 http://californiapolicycenter.org/transparency-many-ways-to-put-your-agencys-budget-online/
 * California Public Records Act of October 10, 2015 https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201520160AB169
@@ -66,65 +71,3 @@ Many open data implementations are the result of good management and their polic
       * Original intent of the data structures are retained
       * Data schemes and techniques for visualization are provided with the databases. 
     * An open data CAFR applies transparency to public finances. This concept allows the public to truly collaborate with the government.
-# Model Open Data Legislation 
-* 1H 2018 Project Objectives (proposed)
-  * Open Data Legislation Guiding Principals (reasons)
-  * Open Data Legislation Framework (key components)
-  * Technical Implementation Specifications / Outline (e.g. dataohio board)
-  * Implementation Budgeting Guidelines (e.g. competitive bidding driving standardization, reducing costs through automation [yearly audits, FOIA requests], driving down the cost of local governments)
-  * Review and contrast published State Open Data Legislation
-  * Publish ODI States and Municipal open data legislation with updated revisions at least twice annually
-  * Collaborate with Government and Policy organizations
-* We collaborate in the open using this wiki, github repository, mailing list discussions, and public meetings. We find experienced people like Duffey and Robb that have been working on the problem of turning good policy into good law. We publish results of our work at least once every six months for public review.
-
-# Principals
-* Open Data Legislation must cover just enough detail to establish a framework that the open data implementation can be built upon
-* Open Data Legislation is required to make permanent good management practices and policy, so a change in leadership does not change the open data implementation
-
-# Framework
-* Define terms
-* Define Leadership
-* Statewide Uniform Accounting Procedures verses Municipal Independence
-* Publishing Data timing and frequency
-* Compliance with Quantity and Quality of Data ( 5 by 5)
-* Influence of other reporting standards
-* Audits
-
-# Implementation
-* Open Data implementations require leadership. There must be an empowered, technically experienced individual or group to keep the open data law true to the policy ideals. Ohio has proposed a board, while California has proposed a data officer that reports to the governor. 
-* Data Board or Data Officer leadership is accountable for
-  * Categories of records are public records by default. Need to set a baseline that all departments can start from.
-  * Recommend technology standards. These will be minimum requirements so extra work is not generated. Ability to export records in TXT format with recommended metadata headers. Open data system able to support exporting data through API using shared key. Commercial vendor product and open source project options with some high level recommendation of staffing requirements. 
-  * Recommend accounting standards. Utilizing the state accounting system is recommended. Otherwise there must be a minimum set of common terms and fields that the state and municipalities can agree on. These accounting standards set the baseline for reporting and publishing.
-  * Recommend metadata standards. The metadata at a minimum define the field headers for the accounting standard fields. 
-  * Collaboration and participation with open government open data organizations such as data.gov (Federal GSA), Open Data Initiative, What Works Cities (Sunlight Foundation), and Data Coalition. Encourage representatives to hold board seats, participate in strategy discussions, and help to keep on top of evolving new options. 
-  * Make annual recommendations with updates
-  * Meet at least 6 times per year with published agendas and meeting results. Follow Robert's rules?
-  * Carrot or Stick: Either grant annual funds for annual participation with state open data system or create a certification system that allows publishing for annual compliance.
-* An archivist or librarian is accountable for the data publishing. The publishing process must be transparent and not require data modification. 
-* Open Data Leadership sets the minimum quality, quantity, and frequency standards. The state departments and municipalities must at least mean the minimum to retain their certification and the ability to be published on the state open data portal. 
-* Audits and CAFR reporting TBD
-
-# Implementation Costs and Savings
-* Review of likely impacts that can be used to justify open data legislation
-* competitive bidding driving standardization. If every new technology contract is a snowflake, then every job will be expensive and slow. Standardization of open data terms, fields, accounting methods, and publishing schedules will allow vendors to create products that can be sold to multiple customers. This will drive down costs.
-  * identify example Ohio single technology contracts as examples here
-  * analysis of one time costs that could have been eliminated with standards
-  * report on likely average cost savings for Ohio technology contracts
-* reducing costs through automation [yearly audits, FOIA requests]
-  * identify example and average Ohio municipal annual audit costs
-  * identify example municipal FOIA requests
-  * report on likely costs savings by open data automation replacing these activities 
-* driving down the cost of local governments. The smaller municipalities have no buying power with vendors. As the larger organizations drive standardization, the smaller municipalities will benefit with options that did not exist before.
-  * identify example small Ohio municipalities that do not have standard financial systems
-  * report the likely cost savings between implementing a one off financial system compared to a standardized financial system from above
-
-# Meetings
-* We have not started publicly meeting yet. Email the mailing list below your interest and we can schedule a regular time to start meeting. 
-* We will always publicly post the meeting agenda and details here.
-
-# Discuss Tools on the Mailing List
-* Email Address: [mailto:opendatainitiative@lists.opendatainitiative.io opendatainitiative@lists.opendatainitiative.io]
-* Subject: [open data legislation] setting a meeting time
-* Message: Let’s start meeting to discuss the project. How about a hangout next Monday at 11am?
-* Review the [[MailingListEtiquette]] for more details on using the mailing lists
