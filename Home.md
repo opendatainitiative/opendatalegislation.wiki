@@ -23,8 +23,8 @@ Many open data implementations are the result of good management and their polic
   * Publish ODI States and Municipal open data legislation with updated revisions at least twice annually
   * Collaborate with Government and Policy organizations
 * We have broken the model legislation down into two parts
-  * How to create the legislation (work so far)[https://github.com/opendatainitiative/opendatalegislation/tree/master/how-to]
-  * Implementation of legislation (work so far)[https://github.com/opendatainitiative/opendatalegislation/tree/master/implementation]
+  * How to create the legislation [work so far](https://github.com/opendatainitiative/opendatalegislation/tree/master/how-to)
+  * Implementation of legislation [work so far](https://github.com/opendatainitiative/opendatalegislation/tree/master/implementation)
 
 * We collaborate in the open using this wiki, github repository, mailing list discussions, and public meetings. We find experienced people like Duffey and Robb that have been working on the problem of turning good policy into good law. We publish results of our work at least once every six months for public review.
 
