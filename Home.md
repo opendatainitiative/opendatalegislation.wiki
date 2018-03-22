@@ -10,17 +10,7 @@ Many open data implementations are the result of good management and their polic
 * List sourced from https://openstates.org/ , http://www.loc.gov/law/help/guide/states.php , and http://www.opendatapolicies.org/browse/by-date/
 * There are many legislation sources that many change, so we must document the source, and copy open data legislation to our github index, so the legislation can be used by users and analysis can be documented. Perhaps we could spin off a open data index project and partner with Sunlight Foundation on the opendatapolicies.org site?
 * We create a subset index of the transparency policies found in the Transparency Report project. Transparency report scores the implementation of open data portals. **The open data legislation project scores the policy and law that governs the open data portals.**
-  * new transparency scoring that can be added to that project
-    * 10% pension liabilities (most portals exclude this critical data)
-    * 10% salary with explanation and comparison to similar roles in the same region private sector
-    * 40% 2016 PIRG features, Page 32, 100 points from 12 reviewed areas with checkbook features accounting for 40% of the score [PIRG 2016 report](https://uspirg.org/reports/usp/following-money-2016-0)
-    * 40% ODI 5 transparency metrics with details for each (focus on policy, this likely will need to be adjusted for overlap with 2016 PIRG)
-* **Criteria for open data legislation scoring**
-  * 20% does the policy establish a data leadership role or board with independence from the administrative branch? 
-  * 10% Are the leadership responsibilities defined in order to preserve oversight over the administration?
-  * 10% is the policy published with versioning
-  * 10% is the law signed
-  * 50% model attributes ([use the model legislation part of this project](https://github.com/opendatainitiative/opendatainitiative.github.io/wiki/Open-Data-Legislation-Project#model-open-data-legislation))
+* [Published scoring found here](https://opendatainitiative.github.io/scoring)
 * Each separate piece of legislation in the index displays a number of fields to explain what the legislation represents along with the score of how complete it is.
   * Title
   * Source
