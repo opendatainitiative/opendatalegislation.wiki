@@ -12,14 +12,6 @@ Many open data implementations are the result of good management and their polic
 * We create a subset index of the transparency policies found in the Transparency Report project. Transparency report scores the implementation of open data portals. **The open data legislation project scores the policy and law that governs the open data portals.**
 * [Published scoring found here](https://opendatainitiative.github.io/scoring)
 * Each separate piece of legislation in the index displays a number of fields to explain what the legislation represents along with the score of how complete it is.
-  * Title
-  * Source
-  * Sponsors
-  * Status
-  * Score
-  * Related Legislation
-  * Summary
-  * Bill Text
 
 # Model Open Data Legislation 
 * 1H 2018 Project Objectives (proposed)
